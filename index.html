@@ -1,0 +1,2321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIAC – Real Investment & Advisory Company | Land for Sale in Western Kenya</title>
+<meta name="description" content="Buy affordable land in Kisumu, Bondo, Kakamega, Eldoret and Western Kenya. RIAC offers flexible payment plans, title deed processing, and trusted land investments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-dark: #A07830;
+    --green-deep: #0D3320;
+    --green-mid: #1A5C38;
+    --green-light: #2A7D52;
+    --green-pale: #EAF3E6;
+    --earth: #8B6914;
+    --cream: #FAF7F0;
+    --white: #FFFFFF;
+    --charcoal: #1C1C1C;
+    --gray-mid: #5A5A5A;
+    --gray-light: #E8E8E0;
+    --gray-subtle: #F4F2EC;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--charcoal);
+    background: var(--white);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    height: 72px;
+    background: rgba(13, 51, 32, 0.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    transition: background 0.3s;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .nav-logo-mark {
+    width: 38px; height: 38px;
+    background: var(--gold);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--green-deep);
+  }
+
+  .nav-brand {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+
+  .nav-brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+    letter-spacing: 2px;
+  }
+
+  .nav-brand-sub {
+    font-size: 9px;
+    color: var(--gold-light);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold-light); }
+
+  .nav-cta {
+    background: var(--gold) !important;
+    color: var(--green-deep) !important;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--gold-light) !important; }
+
+  /* ── HERO ── */
+  .hero {
+    height: 100vh;
+    min-height: 700px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(13,51,32,0.88) 0%, rgba(13,51,32,0.55) 50%, rgba(0,0,0,0.4) 100%),
+      url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1800&q=80') center/cover no-repeat;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 5%;
+    max-width: 760px;
+    margin-top: 72px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+    backdrop-filter: blur(8px);
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+
+  .hero-title {
+    font-size: clamp(44px, 6vw, 80px);
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.05;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+
+  .hero-title em {
+    color: var(--gold-light);
+    font-style: italic;
+  }
+
+  .hero-subtitle-line {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(20px, 2.5vw, 30px);
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 24px;
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.7;
+    max-width: 520px;
+    margin-bottom: 40px;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--green-deep);
+    border: none;
+    padding: 16px 32px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 1.5px solid rgba(255,255,255,0.5);
+    padding: 15px 32px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s;
+    backdrop-filter: blur(8px);
+  }
+
+  .btn-outline:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: var(--gold-light);
+    color: var(--gold-light);
+  }
+
+  .hero-stats {
+    position: absolute;
+    bottom: 0;
+    left: 0; right: 0;
+    z-index: 2;
+    display: flex;
+    background: rgba(13,51,32,0.92);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .hero-stat {
+    flex: 1;
+    padding: 24px 0;
+    text-align: center;
+    border-right: 1px solid rgba(201,168,76,0.1);
+  }
+
+  .hero-stat:last-child { border-right: none; }
+
+  .hero-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--gold-light);
+    display: block;
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 6px;
+    display: block;
+  }
+
+  /* ── SEARCH BAR ── */
+  .search-section {
+    background: var(--cream);
+    padding: 64px 5%;
+    border-bottom: 1px solid var(--gray-light);
+  }
+
+  .search-label {
+    text-align: center;
+    font-size: 13px;
+    color: var(--gray-mid);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    font-weight: 500;
+  }
+
+  .search-card {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: 12px;
+    padding: 32px;
+    max-width: 960px;
+    margin: 0 auto;
+    box-shadow: 0 4px 40px rgba(0,0,0,0.06);
+  }
+
+  .search-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    align-items: end;
+  }
+
+  .search-field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--gray-mid);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .search-field select,
+  .search-field input {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid var(--gray-light);
+    border-radius: 8px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    color: var(--charcoal);
+    background: var(--gray-subtle);
+    appearance: none;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .search-field select:focus,
+  .search-field input:focus {
+    border-color: var(--green-mid);
+    background: var(--white);
+  }
+
+  .search-btn {
+    background: var(--green-deep);
+    color: var(--white);
+    border: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+    letter-spacing: 0.3px;
+  }
+
+  .search-btn:hover { background: var(--green-mid); }
+
+  /* ── SECTION HEADERS ── */
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 600;
+    color: var(--green-deep);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .section-title em {
+    color: var(--green-light);
+    font-style: italic;
+  }
+
+  .section-desc {
+    font-size: 16px;
+    color: var(--gray-mid);
+    line-height: 1.7;
+    max-width: 560px;
+  }
+
+  /* ── PROPERTIES ── */
+  .properties-section {
+    padding: 96px 5%;
+    background: var(--white);
+  }
+
+  .properties-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 48px;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .properties-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 28px;
+  }
+
+  .property-card {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .property-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 60px rgba(13,51,32,0.12);
+    border-color: rgba(201,168,76,0.3);
+  }
+
+  .property-img {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .property-img img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+  }
+
+  .property-card:hover .property-img img {
+    transform: scale(1.04);
+  }
+
+  .property-badge {
+    position: absolute;
+    top: 16px; left: 16px;
+    background: var(--green-deep);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+
+  .property-badge.available {
+    background: var(--green-mid);
+  }
+
+  .property-badge.hot {
+    background: #B84A2B;
+  }
+
+  .property-price-overlay {
+    position: absolute;
+    bottom: 16px; right: 16px;
+    background: rgba(13,51,32,0.9);
+    backdrop-filter: blur(8px);
+    color: var(--gold-light);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+  }
+
+  .property-body {
+    padding: 24px;
+  }
+
+  .property-location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--gold-dark);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .property-location svg {
+    width: 14px; height: 14px;
+    fill: var(--gold-dark);
+  }
+
+  .property-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--green-deep);
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .property-desc {
+    font-size: 13px;
+    color: var(--gray-mid);
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .property-meta {
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid var(--gray-light);
+    padding-top: 16px;
+  }
+
+  .property-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .property-meta-item span:first-child {
+    font-size: 10px;
+    color: var(--gray-mid);
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .property-meta-item span:last-child {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--green-deep);
+  }
+
+  /* ── WHY RIAC ── */
+  .why-section {
+    padding: 96px 5%;
+    background: var(--green-deep);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .why-section::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(201,168,76,0.06) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .why-left .section-eyebrow { color: var(--gold-light); }
+  .why-left .section-title { color: var(--white); }
+  .why-left .section-desc { color: rgba(255,255,255,0.65); }
+
+  .why-items {
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .why-item {
+    display: flex;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(201,168,76,0.1);
+    align-items: flex-start;
+    cursor: pointer;
+    transition: padding 0.2s;
+  }
+
+  .why-item:first-child { padding-top: 0; }
+  .why-item:last-child { border-bottom: none; }
+
+  .why-icon {
+    width: 48px; height: 48px;
+    background: rgba(201,168,76,0.12);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 22px;
+    transition: background 0.2s;
+  }
+
+  .why-item:hover .why-icon {
+    background: rgba(201,168,76,0.2);
+  }
+
+  .why-text h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 6px;
+  }
+
+  .why-text p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.6;
+  }
+
+  .why-right {
+    position: relative;
+  }
+
+  .why-image-main {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .why-stat-cards {
+    position: absolute;
+    bottom: -20px;
+    left: -32px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .why-stat-card {
+    background: rgba(255,255,255,0.97);
+    border-radius: 10px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    min-width: 200px;
+  }
+
+  .why-stat-card-icon {
+    width: 40px; height: 40px;
+    background: var(--green-pale);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+
+  .why-stat-card-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--green-deep);
+    display: block;
+    line-height: 1;
+  }
+
+  .why-stat-card-label {
+    font-size: 11px;
+    color: var(--gray-mid);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── LOCATIONS MAP ── */
+  .locations-section {
+    padding: 96px 5%;
+    background: var(--cream);
+  }
+
+  .locations-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .locations-header .section-desc {
+    margin: 0 auto;
+  }
+
+  .locations-layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .kenya-map-container {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: 16px;
+    padding: 40px;
+    position: relative;
+  }
+
+  .kenya-map-svg {
+    width: 100%;
+    height: auto;
+  }
+
+  .location-pins {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .location-pin-card {
+    background: var(--white);
+    border: 1.5px solid var(--gray-light);
+    border-radius: 10px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .location-pin-card:hover,
+  .location-pin-card.active {
+    border-color: var(--gold);
+    box-shadow: 0 4px 20px rgba(201,168,76,0.12);
+  }
+
+  .location-pin-card.active {
+    background: var(--green-deep);
+  }
+
+  .location-pin-card.active .location-pin-name { color: var(--white); }
+  .location-pin-card.active .location-pin-meta { color: rgba(255,255,255,0.6); }
+  .location-pin-card.active .location-pin-count { color: var(--gold-light); }
+
+  .location-pin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+
+  .location-pin-name {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--green-deep);
+  }
+
+  .location-pin-count {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--gold-dark);
+  }
+
+  .location-pin-meta {
+    font-size: 12px;
+    color: var(--gray-mid);
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section {
+    padding: 96px 5%;
+    background: var(--white);
+    overflow: hidden;
+  }
+
+  .testimonials-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .testimonials-track {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 28px;
+  }
+
+  .testimonial-card {
+    background: var(--cream);
+    border: 1px solid var(--gray-light);
+    border-radius: 12px;
+    padding: 36px;
+    position: relative;
+  }
+
+  .testimonial-quote-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 80px;
+    color: var(--gold-light);
+    line-height: 0.5;
+    margin-bottom: 20px;
+    display: block;
+    opacity: 0.5;
+  }
+
+  .testimonial-text {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--charcoal);
+    margin-bottom: 28px;
+    font-style: italic;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid var(--gray-light);
+    padding-top: 20px;
+  }
+
+  .testimonial-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--gold-light);
+  }
+
+  .testimonial-author-info h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--green-deep);
+  }
+
+  .testimonial-author-info span {
+    font-size: 12px;
+    color: var(--gray-mid);
+  }
+
+  .testimonial-stars {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 8px;
+  }
+
+  .star {
+    width: 14px; height: 14px;
+    fill: var(--gold);
+  }
+
+  /* ── BLOG ── */
+  .blog-section {
+    padding: 96px 5%;
+    background: var(--gray-subtle);
+  }
+
+  .blog-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 48px;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .blog-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 24px;
+  }
+
+  .blog-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--gray-light);
+    transition: transform 0.25s, box-shadow 0.25s;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .blog-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  }
+
+  .blog-card-img {
+    height: 240px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .blog-card.small .blog-card-img {
+    height: 160px;
+  }
+
+  .blog-card-img img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+  }
+
+  .blog-card:hover .blog-card-img img {
+    transform: scale(1.04);
+  }
+
+  .blog-tag {
+    position: absolute;
+    top: 16px; left: 16px;
+    background: var(--gold);
+    color: var(--green-deep);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 4px;
+  }
+
+  .blog-body {
+    padding: 24px;
+  }
+
+  .blog-card.small .blog-body { padding: 18px; }
+
+  .blog-date {
+    font-size: 11px;
+    color: var(--gray-mid);
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .blog-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--green-deep);
+    line-height: 1.2;
+    margin-bottom: 10px;
+  }
+
+  .blog-card.small .blog-title { font-size: 17px; }
+
+  .blog-excerpt {
+    font-size: 13px;
+    color: var(--gray-mid);
+    line-height: 1.6;
+  }
+
+  /* ── PAYMENT CALCULATOR ── */
+  .calc-section {
+    padding: 96px 5%;
+    background: var(--green-deep);
+    position: relative;
+  }
+
+  .calc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    position: relative;
+    z-index: 1;
+  }
+
+  .calc-left .section-eyebrow { color: var(--gold-light); }
+  .calc-left .section-title { color: var(--white); }
+  .calc-left .section-desc { color: rgba(255,255,255,0.6); }
+
+  .calc-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 16px;
+    padding: 40px;
+    backdrop-filter: blur(12px);
+  }
+
+  .calc-field {
+    margin-bottom: 28px;
+  }
+
+  .calc-field label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 12px;
+  }
+
+  .calc-field label span {
+    color: var(--gold-light);
+    font-weight: 600;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+  }
+
+  .calc-slider {
+    width: 100%;
+    height: 4px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 2px;
+    outline: none;
+    appearance: none;
+    cursor: pointer;
+  }
+
+  .calc-slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px; height: 20px;
+    background: var(--gold);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+
+  .calc-result {
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 10px;
+    padding: 24px;
+    margin-top: 8px;
+  }
+
+  .calc-result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .calc-result-row:last-child { border-bottom: none; }
+
+  .calc-result-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .calc-result-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--gold-light);
+  }
+
+  .calc-result-value.big {
+    font-size: 28px;
+  }
+
+  /* ── CTA ── */
+  .cta-section {
+    padding: 120px 5%;
+    background: var(--cream);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&q=60') center/cover;
+    opacity: 0.05;
+  }
+
+  .cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .cta-content .section-title {
+    margin-bottom: 20px;
+  }
+
+  .cta-content .section-desc {
+    margin: 0 auto 40px;
+  }
+
+  .cta-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0A2419;
+    color: rgba(255,255,255,0.7);
+    padding: 80px 5% 0;
+    border-top: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 48px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .footer-brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--white);
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .footer-brand-sub {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .footer-desc {
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 280px;
+    margin-bottom: 28px;
+  }
+
+  .footer-socials {
+    display: flex;
+    gap: 10px;
+  }
+
+  .footer-social {
+    width: 36px; height: 36px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: rgba(255,255,255,0.6);
+    font-size: 14px;
+    transition: all 0.2s;
+  }
+
+  .footer-social:hover {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--green-deep);
+  }
+
+  .footer-col h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--white);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .footer-links a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--gold-light); }
+
+  .footer-contact-item {
+    display: flex;
+    gap: 12px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 14px;
+    align-items: flex-start;
+  }
+
+  .footer-contact-icon {
+    font-size: 16px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .footer-whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background 0.2s;
+  }
+
+  .footer-whatsapp:hover { background: #1fa855; }
+
+  .footer-bottom {
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: rgba(255,255,255,0.3);
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  /* ── WHATSAPP FLOAT ── */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  .whatsapp-bubble {
+    width: 56px; height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 26px;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .whatsapp-bubble:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 28px rgba(37,211,102,0.5);
+  }
+
+  .whatsapp-tooltip {
+    background: var(--green-deep);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    white-space: nowrap;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--gray-subtle);
+    border-top: 1px solid var(--gray-light);
+    border-bottom: 1px solid var(--gray-light);
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    overflow: hidden;
+    flex-wrap: wrap;
+  }
+
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--gray-mid);
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  .trust-item-icon {
+    font-size: 18px;
+  }
+
+  /* ── NEWSLETTER ── */
+  .newsletter-bar {
+    background: var(--gold);
+    padding: 32px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .newsletter-text h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    color: var(--green-deep);
+    margin-bottom: 4px;
+  }
+
+  .newsletter-text p {
+    font-size: 13px;
+    color: rgba(13,51,32,0.7);
+  }
+
+  .newsletter-form {
+    display: flex;
+    gap: 0;
+  }
+
+  .newsletter-input {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px 0 0 6px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    outline: none;
+    min-width: 280px;
+    background: rgba(13,51,32,0.08);
+  }
+
+  .newsletter-submit {
+    background: var(--green-deep);
+    color: var(--white);
+    border: none;
+    padding: 14px 24px;
+    border-radius: 0 6px 6px 0;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .newsletter-submit:hover { background: var(--green-mid); }
+
+  /* ── DIVIDER ── */
+  .gold-divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    border-radius: 2px;
+    margin: 20px 0;
+  }
+
+  /* ── VIEW ALL LINK ── */
+  .view-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--green-mid);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1.5px solid transparent;
+    padding-bottom: 2px;
+    transition: all 0.2s;
+  }
+
+  .view-all:hover {
+    border-color: var(--green-mid);
+    gap: 12px;
+  }
+
+  /* ── PROCESS SECTION ── */
+  .process-section {
+    padding: 96px 5%;
+    background: var(--white);
+  }
+
+  .process-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    position: relative;
+  }
+
+  .process-steps::before {
+    content: '';
+    position: absolute;
+    top: 32px;
+    left: 10%; right: 10%;
+    height: 1.5px;
+    background: linear-gradient(90deg, var(--gray-light), var(--gold-light), var(--gray-light));
+  }
+
+  .process-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 16px;
+    position: relative;
+  }
+
+  .process-num {
+    width: 64px; height: 64px;
+    background: var(--green-deep);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--gold-light);
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+    border: 4px solid var(--white);
+    box-shadow: 0 0 0 1.5px var(--gray-light);
+  }
+
+  .process-step-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--green-deep);
+    margin-bottom: 8px;
+  }
+
+  .process-step-desc {
+    font-size: 12px;
+    color: var(--gray-mid);
+    line-height: 1.6;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .why-grid, .calc-grid, .locations-layout, .blog-grid { grid-template-columns: 1fr; }
+    .blog-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .why-stat-cards { position: static; flex-direction: row; margin-top: 24px; }
+    .process-steps { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .process-steps::before { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .hero-stats { flex-wrap: wrap; }
+    .hero-stat { flex: 0 0 50%; border-right: none; border-bottom: 1px solid rgba(201,168,76,0.1); }
+    .nav-links { display: none; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .newsletter-input { min-width: 180px; }
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge { animation: fadeUp 0.6s ease both; }
+  .hero-title { animation: fadeUp 0.7s 0.1s ease both; }
+  .hero-subtitle-line { animation: fadeUp 0.7s 0.2s ease both; }
+  .hero-desc { animation: fadeUp 0.7s 0.3s ease both; }
+  .hero-actions { animation: fadeUp 0.7s 0.4s ease both; }
+  .hero-stats { animation: fadeUp 0.7s 0.5s ease both; }
+</style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <div class="whatsapp-tooltip">Chat with us on WhatsApp</div>
+  <a href="https://wa.me/254700000000" class="whatsapp-bubble" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-mark">R</div>
+    <div class="nav-brand">
+      <span class="nav-brand-name">RIAC</span>
+      <span class="nav-brand-sub">Real Investment & Advisory</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#properties">Properties</a></li>
+    <li><a href="#locations">Locations</a></li>
+    <li><a href="#why">About</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" class="nav-cta">Book Site Visit</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🇰🇪 Trusted Land Investment in Kenya</div>
+    <h1 class="hero-title">
+      Affordable Land<br>
+      Investments in<br>
+      <em>Western Kenya</em>
+    </h1>
+    <p class="hero-subtitle-line">Own a piece of Kenya's future.</p>
+    <p class="hero-desc">
+      RIAC connects buyers with verified, title-deed-ready land in Kisumu, Bondo, Kakamega, Eldoret and across Western Kenya — with flexible payment plans designed for every investor.
+    </p>
+    <div class="hero-actions">
+      <a href="#properties" class="btn-primary">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+        View Properties
+      </a>
+      <a href="#contact" class="btn-outline">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+        Book Site Visit
+      </a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-num">1,200+</span>
+      <span class="hero-stat-label">Plots Sold</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">850+</span>
+      <span class="hero-stat-label">Happy Clients</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">12</span>
+      <span class="hero-stat-label">Years Experience</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">18</span>
+      <span class="hero-stat-label">Projects Completed</span>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-item-icon">✅</span> Title Deed Guaranteed</div>
+  <div class="trust-item"><span class="trust-item-icon">🏛️</span> Ministry of Lands Approved</div>
+  <div class="trust-item"><span class="trust-item-icon">📋</span> NLC Compliant</div>
+  <div class="trust-item"><span class="trust-item-icon">💳</span> Flexible Monthly Payments</div>
+  <div class="trust-item"><span class="trust-item-icon">🔒</span> 100% Secure Transactions</div>
+</div>
+
+<!-- PROPERTY SEARCH -->
+<section class="search-section">
+  <p class="search-label">Find Your Perfect Plot</p>
+  <div class="search-card">
+    <div class="search-grid">
+      <div class="search-field">
+        <label>Location</label>
+        <select>
+          <option value="">All Locations</option>
+          <option>Kisumu</option>
+          <option>Bondo</option>
+          <option>Kakamega</option>
+          <option>Eldoret</option>
+          <option>Siaya</option>
+          <option>Mumias</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label>Plot Size</label>
+        <select>
+          <option value="">Any Size</option>
+          <option>1/8 Acre</option>
+          <option>1/4 Acre</option>
+          <option>1/2 Acre</option>
+          <option>1 Acre+</option>
+          <option>5 Acres+</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label>Budget (KES)</label>
+        <select>
+          <option value="">Any Budget</option>
+          <option>Under 500K</option>
+          <option>500K – 1M</option>
+          <option>1M – 3M</option>
+          <option>3M – 10M</option>
+          <option>10M+</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label>Project Type</label>
+        <select>
+          <option value="">All Types</option>
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Agricultural</option>
+          <option>Mixed Use</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <button class="search-btn">🔍 Search Plots</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROPERTIES -->
+<section class="properties-section" id="properties">
+  <div class="properties-header">
+    <div>
+      <span class="section-eyebrow">Featured Projects</span>
+      <h2 class="section-title">Prime Land<br><em>Investment Opportunities</em></h2>
+      <div class="gold-divider"></div>
+    </div>
+    <div>
+      <p class="section-desc" style="margin-bottom: 20px;">All plots come with ready title deeds and flexible payment plans starting from KES 10,000/month.</p>
+      <a href="#" class="view-all">View All 47 Properties →</a>
+    </div>
+  </div>
+  <div class="properties-grid">
+
+    <a href="#" class="property-card">
+      <div class="property-img">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Sunrise Gardens Kisumu">
+        <span class="property-badge hot">🔥 Selling Fast</span>
+        <span class="property-price-overlay">From KES 750K</span>
+      </div>
+      <div class="property-body">
+        <div class="property-location">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Kisumu, Nyalenda
+        </div>
+        <h3 class="property-name">Sunrise Gardens Phase 3</h3>
+        <p class="property-desc">Gated community plots near Kisumu City with tarmac road access, electricity and piped water on-site.</p>
+        <div class="property-meta">
+          <div class="property-meta-item">
+            <span>SIZE</span>
+            <span>1/8 Acre</span>
+          </div>
+          <div class="property-meta-item">
+            <span>DEPOSIT</span>
+            <span>KES 150K</span>
+          </div>
+          <div class="property-meta-item">
+            <span>MONTHLY</span>
+            <span>From 15K</span>
+          </div>
+          <div class="property-meta-item">
+            <span>STATUS</span>
+            <span style="color: #1A5C38">Available</span>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#" class="property-card">
+      <div class="property-img">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80" alt="Lakeview Bondo">
+        <span class="property-badge available">New Launch</span>
+        <span class="property-price-overlay">From KES 400K</span>
+      </div>
+      <div class="property-body">
+        <div class="property-location">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Bondo, Siaya County
+        </div>
+        <h3 class="property-name">Lakeview Estate Bondo</h3>
+        <p class="property-desc">Scenic plots along the Lake Victoria belt with spectacular views and high investment appreciation potential.</p>
+        <div class="property-meta">
+          <div class="property-meta-item">
+            <span>SIZE</span>
+            <span>1/4 Acre</span>
+          </div>
+          <div class="property-meta-item">
+            <span>DEPOSIT</span>
+            <span>KES 80K</span>
+          </div>
+          <div class="property-meta-item">
+            <span>MONTHLY</span>
+            <span>From 10K</span>
+          </div>
+          <div class="property-meta-item">
+            <span>STATUS</span>
+            <span style="color: #1A5C38">Available</span>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a href="#" class="property-card">
+      <div class="property-img">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Green Valley Kakamega">
+        <span class="property-badge" style="background:#8B6914">Commercial</span>
+        <span class="property-price-overlay">From KES 1.2M</span>
+      </div>
+      <div class="property-body">
+        <div class="property-location">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Kakamega Town
+        </div>
+        <h3 class="property-name">Green Valley Commercial Park</h3>
+        <p class="property-desc">Strategic commercial plots along the Kakamega–Kisumu highway, perfect for shops, warehouses and offices.</p>
+        <div class="property-meta">
+          <div class="property-meta-item">
+            <span>SIZE</span>
+            <span>50×100 ft</span>
+          </div>
+          <div class="property-meta-item">
+            <span>DEPOSIT</span>
+            <span>KES 240K</span>
+          </div>
+          <div class="property-meta-item">
+            <span>MONTHLY</span>
+            <span>From 25K</span>
+          </div>
+          <div class="property-meta-item">
+            <span>STATUS</span>
+            <span style="color: #1A5C38">5 Left</span>
+          </div>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- PROCESS STEPS -->
+<section class="process-section">
+  <div class="process-header">
+    <span class="section-eyebrow">How It Works</span>
+    <h2 class="section-title">From Inquiry to <em>Title Deed</em></h2>
+    <div class="gold-divider" style="margin: 0 auto;"></div>
+  </div>
+  <div class="process-steps">
+    <div class="process-step">
+      <div class="process-num">1</div>
+      <h4 class="process-step-title">Choose Your Plot</h4>
+      <p class="process-step-desc">Browse verified listings by location, size, and budget that fits your goals.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-num">2</div>
+      <h4 class="process-step-title">Book Site Visit</h4>
+      <p class="process-step-desc">Our team arranges a free site visit so you can see the land in person.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-num">3</div>
+      <h4 class="process-step-title">Reserve & Pay</h4>
+      <p class="process-step-desc">Pay a small deposit to reserve your plot. Flexible installment plans available.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-num">4</div>
+      <h4 class="process-step-title">Sign Agreement</h4>
+      <p class="process-step-desc">Receive your sale agreement and all legal documentation — fully transparent.</p>
+    </div>
+    <div class="process-step">
+      <div class="process-num">5</div>
+      <h4 class="process-step-title">Get Title Deed</h4>
+      <p class="process-step-desc">Upon full payment, receive your individual title deed. Your land, legally yours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY RIAC -->
+<section class="why-section" id="why">
+  <div class="why-grid">
+    <div class="why-left">
+      <span class="section-eyebrow">Why Choose RIAC</span>
+      <h2 class="section-title" style="color: white;">Kenya's Most <em style="color: var(--gold-light)">Trusted</em><br>Land Company</h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc" style="color: rgba(255,255,255,0.65); max-width: 100%;">
+        Since 2012, RIAC has helped over 850 Kenyan families and investors secure land with confidence. We operate with full transparency, legal compliance, and genuine care for every client.
+      </p>
+      <div class="why-items">
+        <div class="why-item">
+          <div class="why-icon">🏛️</div>
+          <div class="why-text">
+            <h4>Full Title Deed Processing</h4>
+            <p>We handle all land registry paperwork. Every plot transfers with an individual title deed — no group titles.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">💳</div>
+          <div class="why-text">
+            <h4>Flexible Payment Plans</h4>
+            <p>Pay in 6 to 36-month installments starting from KES 10,000/month. No bank needed — deal directly with us.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🔍</div>
+          <div class="why-text">
+            <h4>Full Transparency</h4>
+            <p>All land is government-surveyed, NLC-compliant and verified before listing. We share search reports freely.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">🏗️</div>
+          <div class="why-text">
+            <h4>Construction Support</h4>
+            <p>From architectural plans to contractor referrals — we help you build on your land after purchase.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-icon">📊</div>
+          <div class="why-text">
+            <h4>Property Management</h4>
+            <p>Own land in Kenya from the diaspora? We manage, maintain and develop your property on your behalf.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-right">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80" alt="Happy land owners" class="why-image-main">
+      <div class="why-stat-cards">
+        <div class="why-stat-card">
+          <div class="why-stat-card-icon">🏡</div>
+          <div>
+            <span class="why-stat-card-num">1,200+</span>
+            <span class="why-stat-card-label">Plots transferred</span>
+          </div>
+        </div>
+        <div class="why-stat-card">
+          <div class="why-stat-card-icon">⭐</div>
+          <div>
+            <span class="why-stat-card-num">4.9/5</span>
+            <span class="why-stat-card-label">Client satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations-section" id="locations">
+  <div class="locations-header">
+    <span class="section-eyebrow">Our Projects</span>
+    <h2 class="section-title">We Operate Across<br><em>Western Kenya</em></h2>
+    <div class="gold-divider" style="margin: 0 auto;"></div>
+    <p class="section-desc">Strategically chosen locations with high growth potential, good infrastructure, and strong community development.</p>
+  </div>
+  <div class="locations-layout">
+    <div class="kenya-map-container">
+      <!-- Simplified Kenya map focused on western region -->
+      <svg viewBox="0 0 500 520" class="kenya-map-svg" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+            <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.08"/>
+          </filter>
+        </defs>
+        <!-- Kenya outline (simplified) -->
+        <path d="M200,40 L280,30 L360,60 L420,100 L460,160 L470,230 L450,300 L420,370 L380,430 L330,480 L270,510 L210,500 L150,460 L100,400 L60,330 L40,250 L50,170 L90,100 L150,55 Z"
+          fill="#EAF3E6" stroke="#2A7D52" stroke-width="2" filter="url(#shadow)"/>
+        <!-- Lake Victoria -->
+        <ellipse cx="150" cy="300" rx="70" ry="55" fill="#C8E0F4" opacity="0.7"/>
+        <text x="118" y="302" font-family="Outfit,sans-serif" font-size="10" fill="#185FA5" opacity="0.8">Lake</text>
+        <text x="114" y="315" font-family="Outfit,sans-serif" font-size="10" fill="#185FA5" opacity="0.8">Victoria</text>
+
+        <!-- Location pins -->
+        <!-- Kisumu -->
+        <circle cx="190" cy="275" r="14" fill="#0D3320" stroke="#C9A84C" stroke-width="2.5"/>
+        <text x="190" y="279" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="11" font-weight="600" fill="#C9A84C">K</text>
+        <text x="190" y="253" text-anchor="middle" font-family="Outfit,sans-serif" font-size="12" font-weight="600" fill="#0D3320">Kisumu</text>
+        <circle cx="190" cy="275" r="22" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.4" stroke-dasharray="3,3">
+          <animateTransform attributeName="transform" type="rotate" values="0 190 275;360 190 275" dur="8s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Bondo -->
+        <circle cx="150" cy="240" r="12" fill="#0D3320" stroke="#C9A84C" stroke-width="2"/>
+        <text x="150" y="244" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="10" font-weight="600" fill="#C9A84C">B</text>
+        <text x="118" y="228" text-anchor="middle" font-family="Outfit,sans-serif" font-size="11" font-weight="600" fill="#0D3320">Bondo</text>
+
+        <!-- Kakamega -->
+        <circle cx="210" cy="200" r="12" fill="#0D3320" stroke="#C9A84C" stroke-width="2"/>
+        <text x="210" y="204" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="10" font-weight="600" fill="#C9A84C">K</text>
+        <text x="248" y="198" text-anchor="start" font-family="Outfit,sans-serif" font-size="11" font-weight="600" fill="#0D3320">Kakamega</text>
+
+        <!-- Eldoret -->
+        <circle cx="280" cy="155" r="12" fill="#0D3320" stroke="#C9A84C" stroke-width="2"/>
+        <text x="280" y="159" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="10" font-weight="600" fill="#C9A84C">E</text>
+        <text x="298" y="153" text-anchor="start" font-family="Outfit,sans-serif" font-size="11" font-weight="600" fill="#0D3320">Eldoret</text>
+
+        <!-- Siaya -->
+        <circle cx="155" cy="265" r="8" fill="#1A5C38" stroke="#C9A84C" stroke-width="1.5"/>
+        <text x="130" y="282" text-anchor="start" font-family="Outfit,sans-serif" font-size="10" fill="#1A5C38">Siaya</text>
+
+        <!-- Mumias -->
+        <circle cx="195" cy="220" r="8" fill="#1A5C38" stroke="#C9A84C" stroke-width="1.5"/>
+        <text x="205" y="218" text-anchor="start" font-family="Outfit,sans-serif" font-size="10" fill="#1A5C38">Mumias</text>
+
+        <!-- Legend -->
+        <rect x="330" y="420" width="140" height="70" rx="8" fill="white" stroke="#E8E8E0" stroke-width="1"/>
+        <circle cx="350" cy="440" r="6" fill="#0D3320" stroke="#C9A84C" stroke-width="1.5"/>
+        <text x="363" y="444" font-family="Outfit,sans-serif" font-size="10" fill="#1C1C1C">Main Project City</text>
+        <circle cx="350" cy="462" r="5" fill="#1A5C38" stroke="#C9A84C" stroke-width="1.2"/>
+        <text x="363" y="466" font-family="Outfit,sans-serif" font-size="10" fill="#1C1C1C">Sub-location</text>
+        <rect x="344" y="475" width="10" height="6" rx="2" fill="#C8E0F4"/>
+        <text x="363" y="481" font-family="Outfit,sans-serif" font-size="10" fill="#185FA5">Lake Victoria</text>
+      </svg>
+    </div>
+    <div class="location-pins">
+      <div class="location-pin-card active">
+        <div class="location-pin-header">
+          <span class="location-pin-name">Kisumu</span>
+          <span class="location-pin-count">14</span>
+        </div>
+        <p class="location-pin-meta">14 active plots · From KES 750K · 1/8 to 2 acres</p>
+      </div>
+      <div class="location-pin-card">
+        <div class="location-pin-header">
+          <span class="location-pin-name">Bondo, Siaya County</span>
+          <span class="location-pin-count">9</span>
+        </div>
+        <p class="location-pin-meta">9 active plots · From KES 400K · 1/4 to 1 acre</p>
+      </div>
+      <div class="location-pin-card">
+        <div class="location-pin-header">
+          <span class="location-pin-name">Kakamega</span>
+          <span class="location-pin-count">7</span>
+        </div>
+        <p class="location-pin-meta">7 active plots · From KES 900K · Commercial & Residential</p>
+      </div>
+      <div class="location-pin-card">
+        <div class="location-pin-header">
+          <span class="location-pin-name">Eldoret</span>
+          <span class="location-pin-count">11</span>
+        </div>
+        <p class="location-pin-meta">11 active plots · From KES 1.2M · High-appreciation zone</p>
+      </div>
+      <div class="location-pin-card">
+        <div class="location-pin-header">
+          <span class="location-pin-name">Mumias & Siaya</span>
+          <span class="location-pin-count">6</span>
+        </div>
+        <p class="location-pin-meta">6 active plots · From KES 250K · Affordable agricultural land</p>
+      </div>
+      <a href="#" class="btn-primary" style="justify-content: center; margin-top: 8px;">View All Locations →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT CALCULATOR -->
+<section class="calc-section" id="calculator">
+  <div class="calc-grid">
+    <div class="calc-left">
+      <span class="section-eyebrow">Payment Calculator</span>
+      <h2 class="section-title" style="color: white;">Plan Your<br><em style="color: var(--gold-light)">Land Investment</em></h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc" style="color: rgba(255,255,255,0.6); max-width: 100%;">
+        Use our flexible calculator to find a payment plan that works for you. No banks, no credit checks — just straightforward land ownership.
+      </p>
+      <div style="margin-top: 40px; display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,0.7); font-size: 14px;">
+          <span style="font-size: 20px;">📋</span> All plans include free title deed processing
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,0.7); font-size: 14px;">
+          <span style="font-size: 20px;">🔒</span> No hidden charges or legal fees
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,0.7); font-size: 14px;">
+          <span style="font-size: 20px;">💰</span> Early completion discounts available
+        </div>
+      </div>
+    </div>
+    <div class="calc-card">
+      <div class="calc-field">
+        <label>Plot Price (KES) <span id="price-display">750,000</span></label>
+        <input type="range" class="calc-slider" id="price-slider" min="250000" max="5000000" step="50000" value="750000">
+      </div>
+      <div class="calc-field">
+        <label>Deposit (%) <span id="deposit-display">20%</span></label>
+        <input type="range" class="calc-slider" id="deposit-slider" min="10" max="50" step="5" value="20">
+      </div>
+      <div class="calc-field">
+        <label>Payment Period <span id="period-display">24 months</span></label>
+        <input type="range" class="calc-slider" id="period-slider" min="6" max="36" step="6" value="24">
+      </div>
+      <div class="calc-result">
+        <div class="calc-result-row">
+          <span class="calc-result-label">Plot Price</span>
+          <span class="calc-result-value" id="calc-price">KES 750,000</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label">Deposit Amount</span>
+          <span class="calc-result-value" id="calc-deposit">KES 150,000</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label">Balance to Pay</span>
+          <span class="calc-result-value" id="calc-balance">KES 600,000</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label" style="font-weight: 600; color: var(--gold-light);">Monthly Installment</span>
+          <span class="calc-result-value big" id="calc-monthly">KES 25,000</span>
+        </div>
+      </div>
+      <a href="#contact" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 20px; display: flex;">
+        Get This Payment Plan →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="testimonials-header">
+    <span class="section-eyebrow">Client Stories</span>
+    <h2 class="section-title">Trusted by <em>Real Kenyans</em></h2>
+    <div class="gold-divider" style="margin: 0 auto;"></div>
+  </div>
+  <div class="testimonials-track">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <span class="testimonial-quote-mark">"</span>
+      <p class="testimonial-text">I bought land in Kisumu from the diaspora in the UK. RIAC handled everything — site visits, paperwork, title deed transfer. I never had to fly back. The whole process was seamless and they kept me updated every step of the way.</p>
+      <div class="testimonial-author">
+        <img src="https://i.pravatar.cc/100?img=11" alt="James Odhiambo" class="testimonial-avatar">
+        <div class="testimonial-author-info">
+          <h5>James Odhiambo</h5>
+          <span>Diaspora Investor · London, UK</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="testimonial-stars">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <span class="testimonial-quote-mark">"</span>
+      <p class="testimonial-text">The 24-month payment plan was a game changer for my family. We paid as little as KES 18,000/month and now own a quarter-acre plot in Bondo with a genuine title deed. RIAC is the real deal — no fraud, full transparency.</p>
+      <div class="testimonial-author">
+        <img src="https://i.pravatar.cc/100?img=32" alt="Grace Auma" class="testimonial-avatar">
+        <div class="testimonial-author-info">
+          <h5>Grace Auma</h5>
+          <span>Teacher · Kisumu</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="testimonial-stars">
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <span class="testimonial-quote-mark">"</span>
+      <p class="testimonial-text">As a first-time land buyer, I was nervous about fraud. RIAC took me through a site visit, showed me the survey maps, search results, and all legal documents before I paid a single shilling. That level of integrity is rare in Kenya's real estate market.</p>
+      <div class="testimonial-author">
+        <img src="https://i.pravatar.cc/100?img=5" alt="Brian Wafula" class="testimonial-avatar">
+        <div class="testimonial-author-info">
+          <h5>Brian Wafula</h5>
+          <span>Entrepreneur · Eldoret</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-section" id="blog">
+  <div class="blog-header">
+    <div>
+      <span class="section-eyebrow">Investment Education</span>
+      <h2 class="section-title">Land Buying <em>Knowledge Hub</em></h2>
+      <div class="gold-divider"></div>
+    </div>
+    <a href="#" class="view-all">View All Articles →</a>
+  </div>
+  <div class="blog-grid">
+    <a href="#" class="blog-card">
+      <div class="blog-card-img">
+        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=700&q=80" alt="How to buy land safely in Kenya">
+        <span class="blog-tag">Land Guide</span>
+      </div>
+      <div class="blog-body">
+        <span class="blog-date">May 5, 2025</span>
+        <h3 class="blog-title">How to Buy Land Safely in Kenya: A Step-by-Step Guide for First-Time Buyers</h3>
+        <p class="blog-excerpt">Buying land in Kenya without getting scammed requires due diligence. Here's everything you need to verify before signing any agreement — from land searches to title transfers.</p>
+      </div>
+    </a>
+    <a href="#" class="blog-card small">
+      <div class="blog-card-img">
+        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&q=80" alt="Land investment tips Kenya">
+        <span class="blog-tag">Investment</span>
+      </div>
+      <div class="blog-body">
+        <span class="blog-date">April 20, 2025</span>
+        <h3 class="blog-title">5 Reasons Western Kenya Land Is the Best Investment Right Now</h3>
+        <p class="blog-excerpt">Infrastructure boom, devolution funds, and rising demand are driving appreciation in Kisumu and Eldoret.</p>
+      </div>
+    </a>
+    <a href="#" class="blog-card small">
+      <div class="blog-card-img">
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=400&q=80" alt="Avoiding land fraud Kenya">
+        <span class="blog-tag">Fraud Alert</span>
+      </div>
+      <div class="blog-body">
+        <span class="blog-date">April 8, 2025</span>
+        <h3 class="blog-title">10 Red Flags That Signal a Land Scam in Kenya</h3>
+        <p class="blog-excerpt">Protect yourself. Learn the warning signs every buyer must know before committing money to land in Kenya.</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter-bar">
+  <div class="newsletter-text">
+    <h3>Stay Ahead of New Land Releases</h3>
+    <p>Get early access to new projects, price drops and investment tips — direct to your inbox.</p>
+  </div>
+  <div class="newsletter-form">
+    <input type="email" class="newsletter-input" placeholder="Your email address">
+    <button class="newsletter-submit">Subscribe</button>
+  </div>
+</div>
+
+<!-- CTA SECTION -->
+<section class="cta-section" id="contact">
+  <div class="cta-content">
+    <span class="section-eyebrow">Ready to Invest?</span>
+    <h2 class="section-title">Start Your Land Ownership Journey <em>Today</em></h2>
+    <div class="gold-divider" style="margin: 0 auto 24px;"></div>
+    <p class="section-desc">Our team is ready to guide you — whether you're buying your first plot or expanding your property portfolio across Western Kenya.</p>
+    <div class="cta-actions">
+      <a href="tel:+254700000000" class="btn-primary">
+        📞 Call Us: 0700 000 000
+      </a>
+      <a href="https://wa.me/254700000000" class="btn-outline" style="border-color: rgba(13,51,32,0.3); color: var(--green-deep);">
+        💬 WhatsApp Us
+      </a>
+    </div>
+    <div style="margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 480px; margin-left: auto; margin-right: auto;">
+      <div style="text-align: center; padding: 20px; background: white; border-radius: 10px; border: 1px solid var(--gray-light);">
+        <div style="font-size: 24px; margin-bottom: 6px;">📧</div>
+        <div style="font-size: 11px; color: var(--gray-mid); font-weight: 500; letter-spacing: 0.5px; text-transform: uppercase;">Email</div>
+        <div style="font-size: 12px; font-weight: 600; color: var(--green-deep); margin-top: 4px;">info@riac.co.ke</div>
+      </div>
+      <div style="text-align: center; padding: 20px; background: white; border-radius: 10px; border: 1px solid var(--gray-light);">
+        <div style="font-size: 24px; margin-bottom: 6px;">📍</div>
+        <div style="font-size: 11px; color: var(--gray-mid); font-weight: 500; letter-spacing: 0.5px; text-transform: uppercase;">Office</div>
+        <div style="font-size: 12px; font-weight: 600; color: var(--green-deep); margin-top: 4px;">Kisumu CBD</div>
+      </div>
+      <div style="text-align: center; padding: 20px; background: white; border-radius: 10px; border: 1px solid var(--gray-light);">
+        <div style="font-size: 24px; margin-bottom: 6px;">🕘</div>
+        <div style="font-size: 11px; color: var(--gray-mid); font-weight: 500; letter-spacing: 0.5px; text-transform: uppercase;">Hours</div>
+        <div style="font-size: 12px; font-weight: 600; color: var(--green-deep); margin-top: 4px;">Mon–Sat 8–6pm</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <span class="footer-brand-name">RIAC</span>
+      <span class="footer-brand-sub">Real Investment & Advisory Company</span>
+      <p class="footer-desc">
+        Kenya's trusted land investment company, operating since 2012. We help families and investors secure affordable, verified land across Western Kenya with flexible payment plans and guaranteed title deeds.
+      </p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social">f</a>
+        <a href="#" class="footer-social">in</a>
+        <a href="#" class="footer-social">tw</a>
+        <a href="#" class="footer-social">yt</a>
+        <a href="#" class="footer-social">ig</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About RIAC</a></li>
+        <li><a href="#">Properties</a></li>
+        <li><a href="#">Investment Opportunities</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Blog & Resources</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Locations</h4>
+      <ul class="footer-links">
+        <li><a href="#">Land in Kisumu</a></li>
+        <li><a href="#">Land in Bondo</a></li>
+        <li><a href="#">Land in Kakamega</a></li>
+        <li><a href="#">Land in Eldoret</a></li>
+        <li><a href="#">Land in Siaya</a></li>
+        <li><a href="#">Land in Mumias</a></li>
+        <li><a href="#">Commercial Plots</a></li>
+        <li><a href="#">Agricultural Land</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact RIAC</h4>
+      <div class="footer-contact-item">
+        <span class="footer-contact-icon">📍</span>
+        <span>RIAC House, Oginga Odinga Street, Kisumu CBD, Kenya</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="footer-contact-icon">📞</span>
+        <span>+254 700 000 000<br>+254 733 000 000</span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="footer-contact-icon">📧</span>
+        <span>info@riac.co.ke<br>sales@riac.co.ke</span>
+      </div>
+      <a href="https://wa.me/254700000000" class="footer-whatsapp">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 RIAC – Real Investment & Advisory Company. All rights reserved.</span>
+    <div style="display: flex; gap: 24px; flex-wrap: wrap;">
+      <a href="#" style="color: rgba(255,255,255,0.3); text-decoration: none;">Privacy Policy</a>
+      <a href="#" style="color: rgba(255,255,255,0.3); text-decoration: none;">Terms of Service</a>
+      <a href="#" style="color: rgba(255,255,255,0.3); text-decoration: none;">Site Map</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Calculator
+  const priceSlider = document.getElementById('price-slider');
+  const depositSlider = document.getElementById('deposit-slider');
+  const periodSlider = document.getElementById('period-slider');
+
+  function fmt(n) {
+    return 'KES ' + Math.round(n).toLocaleString();
+  }
+
+  function updateCalc() {
+    const price = parseInt(priceSlider.value);
+    const depositPct = parseInt(depositSlider.value);
+    const period = parseInt(periodSlider.value);
+    const depositAmt = price * depositPct / 100;
+    const balance = price - depositAmt;
+    const monthly = balance / period;
+
+    document.getElementById('price-display').textContent = 'KES ' + price.toLocaleString();
+    document.getElementById('deposit-display').textContent = depositPct + '%';
+    document.getElementById('period-display').textContent = period + ' months';
+    document.getElementById('calc-price').textContent = fmt(price);
+    document.getElementById('calc-deposit').textContent = fmt(depositAmt);
+    document.getElementById('calc-balance').textContent = fmt(balance);
+    document.getElementById('calc-monthly').textContent = fmt(monthly);
+  }
+
+  priceSlider.addEventListener('input', updateCalc);
+  depositSlider.addEventListener('input', updateCalc);
+  periodSlider.addEventListener('input', updateCalc);
+  updateCalc();
+
+  // Location card interaction
+  document.querySelectorAll('.location-pin-card').forEach(card => {
+    card.addEventListener('click', function() {
+      document.querySelectorAll('.location-pin-card').forEach(c => c.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 80) {
+      nav.style.boxShadow = '0 4px 24px rgba(0,0,0,0.2)';
+    } else {
+      nav.style.boxShadow = 'none';
+    }
+  });
+</script>
+</body>
+</html>
